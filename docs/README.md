@@ -1,14 +1,16 @@
-# OctoAcme Project Management Documentation
+# OctoAcme Project Management Docs
 
-OctoAcme manages cross-functional delivery through an iterative lifecycle that begins with initiation and ends with release and continuous improvement. Initiation establishes the business need, measurable success metrics, stakeholders, timeline, resources, and initial risks in a project one-pager. Planning converts an approved initiative into a prioritized backlog with acceptance criteria, estimates, a Definition of Done, dependencies, milestones, and a release plan.
+This documentation describes how OctoAcme runs cross-functional projects, from idea to continuous improvement.
 
-Delivery work is tracked with a project board across Backlog, Ready, In Progress, In Review, QA, and Done. Small pull requests include issue links and acceptance criteria, pass automated tests and linting in CI, and receive at least one approval before merging. Project Managers coordinate schedules, risks, dependencies, meetings, and stakeholder updates; Product Managers define outcomes and prioritize the backlog; Developers implement and test features; QA validates quality and acceptance; and stakeholders provide inputs and approvals.
+## Project management approach
 
-Communication is regular and layered: daily standups focus on progress and blockers, weekly delivery and PM-PdM syncs review status and dependencies, demos mark completed increments, and monthly stakeholder updates share broader progress. Risks are maintained in a shared register with impact, likelihood, ownership, mitigation, and status. Blockers escalate through team triage, the Project Manager and Product Lead, dependent teams, and Sponsor-level engagement when they become business-impacting.
+OctoAcme uses an iterative lifecycle built around clear ownership, customer value, small increments, and data-informed decisions. Projects begin with initiation, where the team defines the problem, stakeholders, success measures, and a high-level timeline. Planning turns approved work into a prioritized backlog with milestones, dependencies, estimates, risks, and an agreed release plan.
 
-Quality is designed into execution and release. Teams use unit and integration tests, end-to-end smoke tests for critical flows, CI security scanning, manual QA where needed, and post-deploy verification. Releases require passing CI and security checks, completed acceptance criteria, release notes, rollback or mitigation plans, and stakeholder announcements. Retrospectives capture successes, improvements, owners, due dates, and success criteria, while outstanding action items remain visible in the backlog and weekly reviews.
+Delivery teams execute in short iterations, track progress against acceptance criteria and a clear definition of done, and use regular standups and reviews to surface blockers and changes. Communication is coordinated through weekly PM-PdM syncs, delivery-team standups, stakeholder updates, risk registers, and documented escalation paths. Releases are planned and verified before deployment, then the team communicates outcomes and monitors stability and adoption.
 
-## Process documentation
+The cycle closes with retrospectives that capture what went well, what could improve, and accountable follow-up actions. Shared artifacts, consistent ownership, and evidence-based retrospectives help the team continuously improve while keeping projects transparent and manageable.
+
+## Process guides
 
 - [Project Management Overview](octoacme-project-management-overview.md)
 - [Project Initiation](octoacme-project-initiation.md)
